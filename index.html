@@ -1,9 +1,13 @@
+
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
   <title>Chunchu Bhanu Sri | Portfolio</title>
+
   <style>
     :root {
       --bg: #0f172a;
@@ -16,7 +20,8 @@
       --border: #1f2937;
       --radius: 12px;
       --shadow: 0 18px 45px rgba(15,23,42,0.7);
-      --font-main: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --font-main: system-ui, -apple-system, BlinkMacSystemFont,
+                   "Segoe UI", sans-serif;
     }
 
     * {
@@ -25,9 +30,18 @@
       padding: 0;
     }
 
+    html {
+      scroll-behavior: smooth;
+    }
+
     body {
       font-family: var(--font-main);
-      background: radial-gradient(circle at top, #1e293b 0, #020617 55%, #000 100%);
+      background: radial-gradient(
+        circle at top,
+        #1e293b 0,
+        #020617 55%,
+        #000 100%
+      );
       color: var(--text);
       line-height: 1.6;
       min-height: 100vh;
@@ -53,8 +67,13 @@
       flex-wrap: wrap;
       justify-content: space-between;
       gap: 24px;
-      padding: 24px 24px 20px;
-      background: linear-gradient(135deg, #020617, #020617 40%, #0b1120 100%);
+      padding: 24px;
+      background: linear-gradient(
+        135deg,
+        #020617,
+        #020617 40%,
+        #0b1120
+      );
       border-radius: 20px;
       border: 1px solid rgba(148,163,184,0.24);
       box-shadow: var(--shadow);
@@ -98,7 +117,7 @@
     .tagline {
       font-size: 0.98rem;
       color: var(--muted);
-      max-width: 430px;
+      max-width: 460px;
     }
 
     .contact-block {
@@ -130,10 +149,9 @@
     }
 
     .contact-links a:hover {
-      background: rgba(15,23,42,1);
+      background: #0f172a;
       text-decoration: none;
       border-color: var(--accent);
-      color: var(--accent);
     }
 
     main {
@@ -144,10 +162,14 @@
     }
 
     section {
-      background: radial-gradient(circle at top left, #0b1120 0, #020617 55%);
+      background: radial-gradient(
+        circle at top left,
+        #0b1120 0,
+        #020617 55%
+      );
       border-radius: var(--radius);
       border: 1px solid var(--border);
-      padding: 18px 18px 16px;
+      padding: 18px;
       box-shadow: 0 12px 30px rgba(15,23,42,0.7);
     }
 
@@ -169,9 +191,12 @@
 
     .section-line {
       height: 1px;
-      background: linear-gradient(90deg, var(--accent-soft), transparent);
-      margin-top: 6px;
-      margin-bottom: 10px;
+      background: linear-gradient(
+        90deg,
+        var(--accent-soft),
+        transparent
+      );
+      margin: 6px 0 12px;
       border-radius: 999px;
     }
 
@@ -205,7 +230,6 @@
     .badge-strong {
       color: var(--accent);
       border-color: rgba(56,189,248,0.7);
-      background: rgba(15,23,42,1);
     }
 
     .edu-list {
@@ -216,23 +240,31 @@
 
     .project {
       border-radius: 14px;
-      padding: 12px 12px 10px;
-      background: radial-gradient(circle at top left, #020617 0, #020617 60%, #020617 100%);
+      padding: 14px;
+      background: #020617;
       border: 1px solid rgba(31,41,55,0.9);
-      margin-bottom: 10px;
+      margin-bottom: 12px;
+      transition: transform 0.2s, border-color 0.2s;
+    }
+
+    .project:hover {
+      transform: translateY(-3px);
+      border-color: rgba(56,189,248,0.6);
     }
 
     .project-header {
       display: flex;
       justify-content: space-between;
-      gap: 12px;
+      flex-wrap: wrap;
+      gap: 8px;
       align-items: baseline;
-      margin-bottom: 4px;
+      margin-bottom: 6px;
     }
 
     .project-title {
       font-size: 0.95rem;
       font-weight: 600;
+      color: var(--text);
     }
 
     .project-tag {
@@ -243,6 +275,12 @@
       color: var(--muted);
     }
 
+    .project-tech {
+      font-size: 0.79rem;
+      color: var(--accent);
+      margin-bottom: 7px;
+    }
+
     .project ul {
       margin-left: 16px;
       font-size: 0.86rem;
@@ -250,7 +288,7 @@
     }
 
     .project ul li {
-      margin-bottom: 3px;
+      margin-bottom: 5px;
     }
 
     .skill-grid {
@@ -263,13 +301,13 @@
     .skill-card {
       background: rgba(15,23,42,0.9);
       border-radius: 10px;
-      padding: 8px 9px;
+      padding: 9px;
       border: 1px solid rgba(31,41,55,0.9);
     }
 
     .skill-card h4 {
       font-size: 0.82rem;
-      margin-bottom: 4px;
+      margin-bottom: 6px;
       color: var(--text);
     }
 
@@ -283,15 +321,14 @@
       font-size: 0.74rem;
       padding: 3px 7px;
       border-radius: 999px;
-      background: rgba(15,23,42,1);
-      border: 1px solid rgba(55,65,81,1);
+      background: #0f172a;
+      border: 1px solid #374151;
       color: var(--muted);
     }
 
     .skill-tag-strong {
       border-color: rgba(56,189,248,0.9);
       color: var(--accent);
-      background: rgba(15,23,42,1);
     }
 
     .cert-list,
@@ -303,11 +340,21 @@
 
     .cert-list li,
     .hack-list li {
-      margin-bottom: 6px;
+      margin-bottom: 10px;
+    }
+
+    .cert-list strong,
+    .hack-list strong {
+      color: var(--text);
+    }
+
+    .cert-list a {
+      font-size: 0.78rem;
+      margin-left: 4px;
     }
 
     .footer-line {
-      margin-top: 16px;
+      margin-top: 20px;
       font-size: 0.8rem;
       color: var(--muted);
       text-align: center;
@@ -318,12 +365,15 @@
       header {
         position: static;
       }
+
       main {
         grid-template-columns: minmax(0, 1fr);
       }
+
       .contact-block {
         text-align: left;
       }
+
       .contact-links {
         justify-content: flex-start;
       }
@@ -333,178 +383,486 @@
       .page {
         margin-top: 18px;
       }
+
       header {
-        padding: 18px 16px 16px;
+        padding: 18px 16px;
       }
+
       .name {
         font-size: 1.6rem;
       }
     }
   </style>
 </head>
+
 <body>
+
   <div class="page">
+
+    <!-- HEADER -->
+
     <header>
+
       <div class="intro-main">
+
         <div class="name">CHUNCHU BHANU SRI</div>
+
         <div class="role-pill">
           <span></span>
-          <div>Computer Science & Engineering • 2023–2027</div>
+          <div>CSE - Artificial Intelligence & Machine Learning | 2023–2027</div>
         </div>
+
         <p class="tagline">
-          Passionate CSE student interested in web building, cloud computing, and AI applications, actively learning through projects, certifications, and hackathons.
+          Computer Science and Engineering student specializing in
+          Artificial Intelligence and Machine Learning, interested in
+          building practical technology solutions through software
+          development, AI applications, and continuous learning.
         </p>
+
       </div>
+
       <div class="contact-block">
+
         <div><strong>Email:</strong> bhanusrichunchu8@gmail.com</div>
         <div><strong>Phone:</strong> +91 83674 96219</div>
         <div>Jangaon, Telangana, India</div>
+
         <div class="contact-links">
-          <a href="https://www.linkedin.com/in/bhanu-sri-chunchu-b56820310/" target="_blank">LinkedIn</a>
-          <a href="https://bhanusrichunchu8-ui.github.io/Portfolio/" target="_blank">GitHub</a>
+
+          <a href="https://www.linkedin.com/in/bhanu-sri-chunchu-b56820310/"
+             target="_blank" rel="noopener noreferrer">LinkedIn</a>
+
+          <a href="https://github.com/23h51a66n2-Bhanu"
+             target="_blank" rel="noopener noreferrer">GitHub</a>
+
+          <a href="https://bhanusrichunchu8-ui.github.io/Portfolio/"
+             target="_blank" rel="noopener noreferrer">Portfolio</a>
+
         </div>
+
       </div>
+
     </header>
 
+
     <main>
+
+      <!-- LEFT COLUMN -->
+
       <div>
+
+        <!-- EDUCATION -->
+
         <section id="education">
+
           <div class="section-title">
             Education
             <span class="section-pill">Academics</span>
           </div>
+
           <div class="section-line"></div>
 
           <div class="edu-item">
-            <h3>CMR College of Engineering & Technology, Hyderabad</h3>
+
+            <h3>CMR College of Engineering & Technology</h3>
+
             <div class="edu-meta">
-              Bachelor of Technology in Computer Science and Engineering • 2023–2027
+              Hyderabad, Telangana, India
             </div>
+
+            <div class="edu-meta">
+              Bachelor of Technology in Computer Science and Engineering
+              (Artificial Intelligence and Machine Learning)
+              <br />
+              2023 – 2027
+            </div>
+
             <div class="edu-badge-row">
-              <span class="badge badge-strong">GPA: 8.29 / 10</span>
-              <span class="badge">Hackathons & Workshops</span>
+
+              <span class="badge badge-strong">
+                GPA: 8.29 / 10
+              </span>
+
+              <span class="badge">
+                Hackathons & Workshops
+              </span>
+
             </div>
+
             <ul class="edu-list">
-              <li>Relevant coursework: Data Structures, Algorithms, Operating Systems, Computer Networks, Natural Language Processing.</li>
-              <li>Activities: Participated in hackathons and technical workshops.</li>
+
+              <li>
+                Relevant Coursework: Data Structures, Algorithms,
+                Operating Systems, Computer Networks, and Natural
+                Language Processing.
+              </li>
+
+              <li>
+                Activities: Participated in hackathons and attended
+                technical workshops.
+              </li>
+
             </ul>
+
           </div>
+
         </section>
 
-        <section id="projects" style="margin-top: 18px;">
+
+        <!-- PROJECTS -->
+
+        <section id="projects" style="margin-top:18px;">
+
           <div class="section-title">
             Projects
-            <span class="section-pill">Academic</span>
+            <span class="section-pill">Development & AI</span>
           </div>
+
           <div class="section-line"></div>
 
+
+          <!-- GEOMARK -->
+
           <div class="project">
+
             <div class="project-header">
-              <div class="project-title">Geomark – Location-Based System</div>
-              <div class="project-tag">Academic Project</div>
+
+              <div class="project-title">
+                GeoMark – Location-Based Tracking System
+              </div>
+
+              <div class="project-tag">
+                Team Project
+              </div>
+
             </div>
+
+            <div class="project-tech">
+              Flutter • Dart (Shelf) • SQLite • REST APIs •
+              Geolocator • GPS • Haversine Formula
+            </div>
+
             <ul>
-              <li>Built a GeoMark system to mark, track, and manage geographic locations using GPS and mapping services.</li>
-              <li>Implemented real-time location tagging and interactive visualization on digital maps.</li>
-              <li>Enabled accurate geo-coordinate storage and retrieval for monitoring and analysis.</li>
+
+              <li>
+                Collaborated on developing a geo-fenced attendance
+                tracking application that restricts employee and
+                student check-ins and check-outs to an approved GPS radius.
+              </li>
+
+              <li>
+                Worked with a Flutter mobile client and a Dart
+                (Shelf) REST API to support location-based attendance.
+              </li>
+
+              <li>
+                Implemented GPS distance validation using the
+                Haversine Formula to verify whether users are
+                within the permitted location radius.
+              </li>
+
+              <li>
+                Used SQLite for data storage and token-based
+                authentication for secure API access.
+              </li>
+
             </ul>
+
           </div>
+
+
+          <!-- MEMORYLINK -->
+
+          <div class="project">
+
+            <div class="project-header">
+
+              <div class="project-title">
+                MemoryLink – Adaptive Personal Memory Retrieval
+                and Knowledge Reconstruction
+              </div>
+
+              <div class="project-tag">
+                Major Project
+              </div>
+
+            </div>
+
+            <div class="project-tech">
+              RAG • Vector Embeddings • Semantic Search •
+              Knowledge Graphs • Multimodal AI
+            </div>
+
+            <ul>
+
+              <li>
+                Developing a multimodal AI memory assistant that
+                indexes and organizes information from text,
+                images, and audio.
+              </li>
+
+              <li>
+                Uses vector embeddings and semantic search to
+                retrieve relevant information based on user queries.
+              </li>
+
+              <li>
+                Integrates knowledge graphs and Retrieval-Augmented
+                Generation (RAG) to reconstruct context-aware answers
+                across different time periods.
+              </li>
+
+              <li>
+                Aims to provide adaptive personal memory retrieval
+                and improve how users access previously stored
+                information.
+              </li>
+
+            </ul>
+
+          </div>
+
         </section>
+
       </div>
 
+
+      <!-- RIGHT COLUMN -->
+
       <div>
+
+        <!-- TECHNICAL SKILLS -->
+
         <section id="skills">
+
           <div class="section-title">
-            Skills
-            <span class="section-pill">Technical & Soft</span>
+            Technical Skills
+            <span class="section-pill">Skills</span>
           </div>
+
           <div class="section-line"></div>
 
           <div class="skill-grid">
+
             <div class="skill-card">
+
               <h4>Programming</h4>
+
               <div class="skill-tags">
-                <span class="skill-tag-strong">Python</span>
+                <span class="skill-tag-strong skill-tag">Python</span>
               </div>
+
             </div>
 
-            <div class="skill-card">
-              <h4>Web</h4>
-              <div class="skill-tags">
-                <span class="skill-tag-strong">HTML</span>
-                <span class="skill-tag-strong">CSS</span>
-              </div>
-            </div>
 
             <div class="skill-card">
+
+              <h4>Web Technologies</h4>
+
+              <div class="skill-tags">
+                <span class="skill-tag-strong skill-tag">HTML</span>
+                <span class="skill-tag-strong skill-tag">CSS</span>
+              </div>
+
+            </div>
+
+
+            <div class="skill-card">
+
               <h4>Database</h4>
+
               <div class="skill-tags">
-                <span class="skill-tag-strong">SQL</span>
+                <span class="skill-tag-strong skill-tag">SQL</span>
               </div>
+
             </div>
 
+
             <div class="skill-card">
+
               <h4>Core CS</h4>
+
               <div class="skill-tags">
-                <span class="skill-tag">Data Structures & Algorithms</span>
-                <span class="skill-tag">Operating Systems</span>
+                <span class="skill-tag">OS</span>
                 <span class="skill-tag">DBMS</span>
                 <span class="skill-tag">Computer Networks</span>
               </div>
+
             </div>
 
+
             <div class="skill-card">
+
               <h4>Tools</h4>
+
               <div class="skill-tags">
-                <span class="skill-tag-strong">Visual Studio Code</span>
-                <span class="skill-tag-strong">GitHub</span>
+                <span class="skill-tag-strong skill-tag">VS Code</span>
+                <span class="skill-tag-strong skill-tag">GitHub</span>
+                <span class="skill-tag">Google Colab</span>
+                <span class="skill-tag">Jupyter Notebook</span>
               </div>
+
             </div>
 
+
             <div class="skill-card">
-              <h4>Other</h4>
+
+              <h4>Soft Skills</h4>
+
               <div class="skill-tags">
                 <span class="skill-tag">Communication</span>
                 <span class="skill-tag">Teamwork</span>
               </div>
+
             </div>
+
           </div>
+
         </section>
 
-        <section id="certifications" style="margin-top: 18px;">
+
+        <!-- CERTIFICATIONS -->
+
+        <section id="certifications" style="margin-top:18px;">
+
           <div class="section-title">
             Certifications
-            <span class="section-pill"></span>
+            <span class="section-pill">Credentials</span>
           </div>
+
           <div class="section-line"></div>
 
           <ul class="cert-list">
-            <li><strong>ServiceNow Certified System Adminstartor (CSA) - ServiceNow University</strong></li>
-            <li><strong>Service Certified Application Developer (CAD) - ServiceNow University </strong></li>
-            <li><strong>Build Intelligent Agent Using DeepSeek & N8n - Coursera </strong></li>
-            <li><strong>Salesforce Certified Agentforce Specialist - Salesforce </strong></li>  
+
+            <li>
+
+              <strong>Deloitte – Technology Job Simulation</strong>
+              <br />
+              <span>Forage</span>
+
+              <br />
+
+              <a href="https://drive.google.com/file/d/1_dhV5CYqFE-5hgjfMb4fHG52vcZcfc07/view?usp=sharing"
+                 target="_blank" rel="noopener noreferrer">
+                View Certificate
+              </a>
+
+            </li>
+
+
+            <li>
+
+              <strong>ServiceNow Certified System Administrator (CSA)</strong>
+              <br />
+              <span>ServiceNow University</span>
+
+              <br />
+
+              <a href="https://drive.google.com/file/d/1FHCwIHVPDaY0okg-7zyrIB12AEprPTrD/view?usp=sharing"
+                 target="_blank" rel="noopener noreferrer">
+                View Certificate
+              </a>
+
+            </li>
+
+
+            <li>
+
+              <strong>ServiceNow Certified Application Developer (CAD)</strong>
+              <br />
+              <span>ServiceNow University</span>
+
+              <br />
+
+              <a href="https://drive.google.com/file/d/15A1ipQnENr34Xc2IbHQqQtInhV7GDuQg/view?usp=sharing"
+                 target="_blank" rel="noopener noreferrer">
+                View Certificate
+              </a>
+
+            </li>
+
+
+            <li>
+
+              <strong>Build Intelligent Agents Using DeepSeek & n8n</strong>
+              <br />
+              <span>Coursera</span>
+
+              <br />
+
+              <a href="https://drive.google.com/file/d/1bVhloO0oJ8HIeK0QxLh6cToLF3EmZUs2/view?usp=sharing"
+                 target="_blank" rel="noopener noreferrer">
+                View Certificate
+              </a>
+
+            </li>
+
+
+            <li>
+
+              <strong>Salesforce Certified Agentforce Specialist</strong>
+              <br />
+              <span>Salesforce</span>
+
+            </li>
+
           </ul>
+
         </section>
 
-        <section id="hackathons" style="margin-top: 18px;">
+
+        <!-- HACKATHONS -->
+
+        <section id="hackathons" style="margin-top:18px;">
+
           <div class="section-title">
             Hackathons
             <span class="section-pill">Experience</span>
           </div>
+
           <div class="section-line"></div>
 
           <ul class="hack-list">
+
             <li>
-              <strong>National Level AI Autonomous Hackathon 2025 – VRS Siddhartha, Vijayawada</strong>: Participated in a 48-hour hackathon focused on AI use-cases, teamwork, and solving real-world problems under time constraints.
+
+              <strong>
+                National Level AI Autonomous Hackathon 2025
+              </strong>
+
+              <br />
+
+              VRS Siddhartha, Vijayawada
+
+              <br /><br />
+
+              Participated in a 48-hour national-level AI hackathon,
+              collaborating with a team to tackle real-world
+              problem statements and develop solutions under
+              time constraints.
+
             </li>
+
           </ul>
+
         </section>
+
       </div>
+
     </main>
 
+
+    <!-- FOOTER -->
+
     <div class="footer-line">
-      Designed & coded by CHUNCHU BHANU SRI • Open to internships and project collaborations.
+
+      Designed & Coded by CHUNCHU BHANU SRI
+      <br />
+      Open to internships, learning opportunities, and project collaborations.
+
     </div>
+
   </div>
+
 </body>
 </html>
