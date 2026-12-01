@@ -39,6 +39,11 @@ I am a passionate Computer Science & Engineering student at CMR College of Engin
 Technologies: Flutter, Dart (shelf), SQLite, REST APIs, Geolocator (GPS / Haversine Formula).
 Collaborated on a geo-fenced attendance tracking app that restricts employee/student check-ins and check-outs to an approved GPS radius, built with a Flutter mobile client, a Dart (shelf)REST API using Haversine distance validation and token authentication, and a SQLite database.
 
+#### MemoryLink- Adaptive Personal Memory Retrieval and Knowledge Reconstruction(Major Project):
+Technologies: Retrieval-Augmented Generation (RAG), Vector Embeddings, Semantic Search, Knowledge Graphs, Multimodal AI (Text, Image, Audio)
+Built a multimodal AI memory assistant that indexes text, images, and audio using vector embeddings and memory graphs, leveraging adaptive retrieval and RAG to reconstruct context-aware answers across time periods
+
+
 ### Technical Skills
 
 **Programming Languages**: Python
