@@ -4,7 +4,7 @@ Welcome to my personal portfolio website! This site showcases my projects, skill
 
 ## Portfolio Link
 
-**Live Website:** [https://bhanusrichunchu8-ui.github.io/Portfolio/]
+**Live Website:** [https://bhanusri-22-ui.github.io/Portfolio/]
 
 ## About Me
 
