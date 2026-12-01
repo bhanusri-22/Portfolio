@@ -30,15 +30,14 @@ I am a passionate Computer Science & Engineering student at CMR College of Engin
 - **Bachelor of Technology in Computer Science and Engineering**
   - CMR College of Engineering & Technology, Hyderabad
   - 2023-2027
-  - GPA: 8.19/10
+  - GPA: 8.29/10
   - Relevant Coursework: Data Structures, Algorithms, Operating Systems, Computer Networks, Natural Language Processing
 
 ### Projects
 
 #### Geomark - Location-Based System (Academic Project)
-- GPS and mapping services integration
-- Real-time location tagging and visualization
-- Accurate geo-coordinate storage and retrieval
+Technologies: Flutter, Dart (shelf), SQLite, REST APIs, Geolocator (GPS / Haversine Formula).
+Collaborated on a geo-fenced attendance tracking app that restricts employee/student check-ins and check-outs to an approved GPS radius, built with a Flutter mobile client, a Dart (shelf)REST API using Haversine distance validation and token authentication, and a SQLite database.
 
 ### Technical Skills
 
@@ -46,12 +45,13 @@ I am a passionate Computer Science & Engineering student at CMR College of Engin
 **Web Technologies**: HTML, CSS
 **Databases**: SQL
 **Core CS Concepts**: DSA, Operating Systems, DBMS, Computer Networks
-**Tools**: Visual Studio Code, GitHub
+**Tools**: Visual Studio Code, GitHub, Jupyter NoteBook, Google Collab
 **Soft Skills**: Communication, Teamwork
 
 ### Certifications
 
-- **ServiceNow Certified System Administrator (CSA) - ServiceNow University
+- **Deloitte – Technology Job Simulation(via: Forage)  
+- **ServiceNow Certified System Administrator (CSA) - ServiceNow University 
 - **ServiceNow Certified Application Developer (CAD) - ServiceNow University
 - **Build Intelligent Agents Using DeepSeek & N8n - Coursera
 - **Salesforce Certified Agentforce Specialist - Salesforce
